@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/title.scene
+    guid: e751006201c44ad40b221a30c2fa871d
+  - enabled: 1
+    path: Assets/Scenes/choose_level.scene
+    guid: 1301c8f8ecbb4e34db43153fa452a665
+  - enabled: 1
+    path: Assets/Scenes/level1.scene
+    guid: 579c0c477e7919a4b980cdaaf6f60d0a
+  - enabled: 1
+    path: Assets/Scenes/level2.scene
+    guid: 0db96223bede5a6409fe217e26717a86
+  m_BuildProfiles: []
+  m_configObjects: {}
+  m_SlimFeaturesWeixinMiniGame:
+    AllocateOverhead: 1
+    DecompressASTC: 0
+    DecompressDXT: 1
+    DecompressETC: 1
+    FreeTypeSfntPng: 1
+    LightProbe: 2
+    UseStringInternPool: 2
