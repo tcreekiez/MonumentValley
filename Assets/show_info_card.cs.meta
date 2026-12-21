@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: CXkbtHmtACh1mDyHprabcAEg7OUzjijkzMxjFtOw2qqXCF+nFxndbGw=
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - circle: {fileID: 5679399872818116267, guid: 4546d644473181f4f80b6d7f1f082f65, type: 3}
+  - pos: {instanceID: 0}
+  - info_card: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

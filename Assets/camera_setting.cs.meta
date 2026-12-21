@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: B34YvSOvUX6kqTIHKfAhjmEBIVsm1Cklf8snX/faNo3NG1i189O1qvY=
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - main_c: {fileID: 3453108231417090122, guid: 74837bf7912546a46b211f557d5aa2da, type: 3}
+  - depth_c: {fileID: 4231003554245925115, guid: 7bf0f822a93f41743a114fac59252516, type: 3}
+  - depth_mat: {fileID: 2100000, guid: 5a07bc1695a582749a92193840ee49ff, type: 2}
+  - main_mat: {fileID: 2100000, guid: 96320dc292ef00444a6f599a170b695c, type: 2}
+  - obj: {fileID: 2568243078307385105, guid: 49d0621b14702f645880ca36eb8c42ee, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
